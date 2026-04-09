@@ -1,0 +1,50 @@
+{
+    "https://time.is/": [
+        {
+            "time": "2026-04-09 08:44:27",
+            "status": "Changed"
+        },
+        {
+            "time": "2026-04-09 08:43:32",
+            "status": "Changed"
+        },
+        {
+            "time": "2026-04-09 08:23:29",
+            "status": "Changed"
+        },
+        {
+            "time": "2026-04-08 09:33:55",
+            "status": "Changed"
+        },
+        {
+            "time": "2026-04-08 09:25:11",
+            "status": "Changed"
+        },
+        {
+            "time": "2026-04-08 09:24:16",
+            "status": "Changed"
+        }
+    ],
+    "https://www.worldometers.info/world-population": [
+        {
+            "time": "2026-04-08 09:35:08",
+            "status": "No Change"
+        },
+        {
+            "time": "2026-04-08 09:34:13",
+            "status": "Baseline Saved"
+        }
+    ],
+    "https://coinmarketcap.com": [
+        {
+            "time": "2026-04-08 09:36:10",
+            "status": "Baseline Saved"
+        }
+    ],
+    "https://www.bbc.com": [
+        {
+            "time": "2026-04-08 09:50:43",
+            "status": "Baseline Saved"
+        }
+    ]
+}

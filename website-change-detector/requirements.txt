@@ -1,0 +1,6 @@
+flask
+selenium
+webdriver-manager
+beautifulsoup4
+boto3
+python-dotenv
